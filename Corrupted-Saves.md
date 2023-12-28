@@ -1,4 +1,4 @@
-Update 12/28/2023:
+### Update 12/28/2023
 
 **TL;DR: Your saves may become corrupted/uncorrupted after any game update when using a mod. An update can allow you to load saves that would previously crash, but it can also cause you to crash when loading saves that were previously fine.**
 
@@ -14,7 +14,21 @@ So things will change with updates. It's possible that they will fix all of this
 
 The previous TL;DR was that if you ever use the mod with events disabled, then it would corrupt your save. Now, the TL;DR is that if you ever load the save with the mod, you cannot load it without the mod again. Who knows if that will be fixed in a future update?
 
----
+I tried to test which lines of the mod cause the game to crash, but it's not purely dependent on the contents of the mod. For example, I reverted line X of the mod back to line X of the original game file, and the game loaded fine. Then I reverted line Y, and the game crashed. After reverting line Y again (back to modded value), the game still crashes, despite the content of the mod being identical to when it would load the game fine. Because of this impurity in my tests, I stopped partway through. This is the table I was coming up with, but I noticed this testing impurity twice, so even this table could be wrong depending on additional context with your save. But at least you can use this mod and then later disable the weapon durability and infinite arrow changes.
+
+| Property    | Can Be Reverted? |
+|---|---|
+| MeleeWpnDurabilityMulReduce | Y |
+| InfiniteArrows | Y |
+| ThrownMeleeWeaponDurabilityLoss | Y |
+| EquipmentSlotsCount | N? |
+| ConsumableSlotsCount | Y? |
+| QuickSlotsCount | Y |
+| MaxInventorySize | Y |
+| AmmoSlotsCount | Y |
+| StorageAmmoSlotsCount | Y |
+
+### First revision
 
 **TL;DR: Do not use mods with community events disabled. If you do, then your save will become corrupted and you will be forced to forever play with community events disabled.**
 
