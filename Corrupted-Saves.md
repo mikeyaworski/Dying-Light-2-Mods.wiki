@@ -12,6 +12,8 @@ Previously, if I were to do mods on, events off, the game would load, but it wou
 
 So things will change with updates. It's possible that they will fix all of this in a future update, or fix nothing, or make it worse, or fix some things and break others.
 
+The previous TL;DR was that if you ever use the mod with events disabled, then it would corrupt your save. Now, the TL;DR is that if you ever load the save with the mod, you cannot load it without the mod again. Who knows if that will be fixed in a future update?
+
 ---
 
 **TL;DR: Do not use mods with community events disabled. If you do, then your save will become corrupted and you will be forced to forever play with community events disabled.**
