@@ -1,3 +1,19 @@
+Update 12/28/2023:
+
+**TL;DR**: Your saves may become corrupted/uncorrupted after any game update when using a mod. An update can allow you to load saves that would previously crash, but it can also cause you to crash when loading saves that were previously fine.
+
+After an update in November or December for the game, my previously-corrupted save was working again under some circumstances. Previously, the game would crash when loading the save with the mod + community events on, or without the mod (regardless of community events toggle). So in four possible configurations (mod on/off, events on/off), I was only able to run the game with one of them: mod on, events off. After that update, I'm now able to run the save with two configurations: mod on, events on/off. But I'm required to use the mod to prevent crashing. The downside of this update is that now, even for a fresh, uncorrupted save, the game crashes unless I run the save with mods. Previously, on that fresh save, I was able to run the game with the following configurations:
+
+- mods on, events on
+- mods off, events on
+- mods off, events off
+
+Previously, if I were to do mods on, events off, the game would load, but it would corrupt the save. Any other configuration was fine. But now, I can't even run the save with mods off at all.
+
+So things will change with updates. It's possible that they will fix all of this in a future update, or fix nothing, or make it worse, or fix some things and break others.
+
+---
+
 **TL;DR: Do not use mods with community events disabled. If you do, then your save will become corrupted and you will be forced to forever play with community events disabled.**
 
 I had a problem where my save got corrupted. After the game updated from version 1.12.1c to 1.12.2e, my save was corrupted. I back up my saves occasionally, and I found a previous one which was not corrupted.
