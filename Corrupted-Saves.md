@@ -1,3 +1,9 @@
+### Update 3/11/2024
+
+If your save is unable to be played regardless of the presence of mods and regardless of if community events are enabled/disabled, you can launch the game in Offline mode ("Go Offline" on Steam) and it will allow you to load the game. This just happened to mine.
+
+Mods are extremely flakey with the current way events are implemented, so your save may be unusable during a certain event or after any random game update. Eventually it may work again, but in the meantime, you will have to use another save to complete event challenges / play with friends, or play in offline mode.
+
 ### Update 12/28/2023
 
 **TL;DR: Your saves may become corrupted/uncorrupted after any game update when using a mod. An update can allow you to load saves that would previously crash, but it can also cause you to crash when loading saves that were previously fine.**
